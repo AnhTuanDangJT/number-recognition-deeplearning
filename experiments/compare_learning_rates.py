@@ -17,7 +17,7 @@ from model import DigitRecognitionNN
 
 
 # STEP 2: Experiment configuration
-LEARNING_RATES = [0.0001, 0.01, 1.0]
+LEARNING_RATES = [0.01, 1.0, 3.0, 10.0, 100.0]
 EPOCHS = 5
 BATCH_SIZE = 64
 SEED = 42
